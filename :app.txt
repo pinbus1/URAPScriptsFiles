@@ -1,0 +1,28 @@
+/app ---
+
+Idea:: 
+
+3D model viewer: 
+├─Can view/display 3D models
+├─can annotate 3D models and save the annotation and display it
+├──display/highlight the annotation with a text bubble view/side bar to explain annotation
+└───be able to import 3D models form desktop
+
+Folder structure: 
+WEBSITE
+└── 3D Viewer Component
+    ├── Three.js scene -- THREE.Raycaster// vector.project(camera)
+    ├── Annotation system
+    ├── UI overlay
+    └── JSON data 
+/app
+├── viewer.html
+├── app.js
+├── loader.js -- (GLTFLoader or OBJLoader + MTLLoader (for you to upload two types of files.)
+├── style.css
+├── menu.css
+├── models/              - (for storing uploaded models)
+│   └── uploaded/ 
+├── libs/              -- (if you want local copies. TBD.)
+│   └── three.min.js
+└── assets/            ---  (for icons, etc. TBD.) 

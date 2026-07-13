@@ -1,5 +1,5 @@
 /app ---
-
+Note: Some files are not visible, and the tie-in for the python scripts is scrapped. 
 Idea:: 
 
 3D model viewer: 
